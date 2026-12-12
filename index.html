@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Scarpion_uz — zamonaviy, tez va mobilga mos veb-saytlar">
+  <title>Scarpion_uz — Digital Designer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261212theme">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb orb-one"></div>
+    <div class="ambient-orb orb-two"></div>
+    <canvas id="stars"></canvas>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Scarpion_uz bosh sahifa">
+      <span class="brand-mark">S</span>
+      <span>Scarpion<span class="accent-dot">.</span>uz</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Asosiy menyu">
+      <a href="#about" data-i18n="navAbout">Haqimda</a>
+      <a href="#services" data-i18n="navServices">Xizmatlar</a>
+      <a href="#projects" data-i18n="projects">Loyihalar</a>
+      <a href="#contact" data-i18n="contact">Aloqa</a>
+    </nav>
+
+    <div class="top-actions">
+      <div class="language-picker" aria-label="Tilni tanlash">
+        <button data-lang="uz" aria-label="O'zbekcha">UZ</button>
+        <button data-lang="en" aria-label="English">EN</button>
+        <button data-lang="ru" aria-label="Русский">RU</button>
+      </div>
+      <button id="themeBtn" class="icon-button" aria-label="Mavzuni o'zgartirish">☾</button>
+      <button class="menu-button" id="menuBtn" aria-label="Menyuni ochish"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <div class="availability"><span></span><b data-i18n="available">Yangi loyihalarga tayyor</b></div>
+        <p class="eyebrow" data-i18n="hello">Assalomu alaykum, men —</p>
+        <h1>Scarpion <em>_uz</em></h1>
+        <p class="hero-role"><span data-i18n="rolePrefix">Frontend</span> <strong data-i18n="role">Developer</strong></p>
+        <p class="hero-text" data-i18n="intro">Zamonaviy, tez va mobil qurilmalarga mos bo‘lgan raqamli mahsulotlar yarataman.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects"><span data-i18n="viewWork">Ishlarimni ko‘rish</span><i>↗</i></a>
+          <a class="button button-ghost" href="https://t.me/Scarp1onuz" target="_blank" rel="noopener"><span data-i18n="write">Bog‘lanish</span><i>↗</i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-card">
+          <div class="profile-grid"></div>
+          <div class="profile-top"><span class="status-dot"></span><b>SCARPION.UZ</b><small>©2026</small></div>
+          <div class="profile-monogram">S<span>_</span></div>
+          <div class="profile-footer">
+            <div><small data-i18n="based">Joylashuv</small><strong data-i18n="city">Urganch, UZ</strong></div>
+            <div><small data-i18n="experience">Tajriba</small><strong>2+ <span data-i18n="years">yil</span></strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span></span><b data-i18n="scroll">Pastga</b></div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>WEB DESIGN</span><i>✦</i><span>DEVELOPMENT</span><i>✦</i><span>CREATIVE CODING</span><i>✦</i><span>UI / UX</span><i>✦</i>
+        <span>WEB DESIGN</span><i>✦</i><span>DEVELOPMENT</span><i>✦</i><span>CREATIVE CODING</span><i>✦</i><span>UI / UX</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="about section-shell" id="about">
+      <div class="section-heading reveal">
+        <p class="section-index">01 / 05</p>
+        <h2 data-i18n="about">Men haqimda</h2>
+      </div>
+      <div class="about-layout">
+        <p class="about-lead reveal" data-i18n="aboutText">Urganchlik frontend dasturchi va raqamli dizayner. Oddiy kod emas, maqsadga yo'naltirilgan, chiroyli va ishlaydigan tajriba yarataman.</p>
+        <div class="facts-grid reveal">
+          <article><strong data-stat="15">15</strong><span data-i18n="ageLabel">Yosh</span></article>
+          <article><strong data-stat="5">5+</strong><span data-i18n="projectLabel">Loyiha</span></article>
+          <article><strong>3</strong><span data-i18n="languageLabel">Til</span></article>
+        </div>
+      </div>
+
+      <div class="skills-panel reveal">
+        <div class="skills-heading"><b data-i18n="skills">Texnologiyalar</b><span data-i18n="skillsHint">Ko‘proq bilish uchun ustiga bosing</span></div>
+        <div class="skills-list">
+          <button data-skill="html"><span>01</span><b>HTML</b><i>↗</i></button>
+          <button data-skill="css"><span>02</span><b>CSS</b><i>↗</i></button>
+          <button data-skill="js"><span>03</span><b>JavaScript</b><i>↗</i></button>
+          <button data-skill="ts"><span>04</span><b>TypeScript</b><i>↗</i></button>
+          <button data-skill="cpp"><span>05</span><b>C++</b><i>↗</i></button>
+        </div>
+        <p id="skillInfo" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="services section-shell" id="services">
+      <div class="section-heading reveal">
+        <p class="section-index">02 / 05</p>
+        <h2 data-i18n="services">Xizmatlar</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-number">01</div><div class="service-icon">◫</div>
+          <h3 data-i18n="s1">Veb-saytlar</h3><p data-i18n="s1d">Portfolio, biznes va do‘konlar uchun zamonaviy, tezkor saytlar.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-number">02</div><div class="service-icon">⌁</div>
+          <h3 data-i18n="s2">Frontend</h3><p data-i18n="s2d">Mobilga mos, interaktiv va qulay foydalanuvchi interfeysi.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-number">03</div><div class="service-icon">◎</div>
+          <h3 data-i18n="s3">Dizayn</h3><p data-i18n="s3d">O‘ziga xos vizual uslub, tipografiya va harakatli elementlar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section-shell" id="projects">
+      <div class="section-heading project-heading reveal">
+        <div><p class="section-index">03 / 05</p><h2 data-i18n="projects">Tanlangan loyihalar</h2></div>
+        <div class="project-filters" aria-label="Loyiha filtrlari">
+          <button class="active" data-filter="all" data-i18n="filterAll">Barchasi</button>
+          <button data-filter="web" data-i18n="filterWeb">Web</button>
+          <button data-filter="soon" data-i18n="filterSoon">Tez kunda</button>
+        </div>
+      </div>
+      <div class="project-grid">
+        <a class="project-card featured reveal" href="https://hisobkitob-proektuz.netlify.app" target="_blank" rel="noopener" data-category="web">
+          <div class="project-preview preview-account"><span>01</span><div class="preview-ui"><i></i><i></i><i></i><b>$24,650</b></div></div>
+          <div class="project-meta"><div><small>FINANCE / WEB APP</small><h3 data-i18n="p1">Hisob-kitob</h3></div><b>↗</b></div>
+        </a>
+        <a class="project-card reveal" href="https://retseptlar.netlify.app" target="_blank" rel="noopener" data-category="web">
+          <div class="project-preview preview-recipe"><span>02</span><div class="recipe-bowl">🥗</div></div>
+          <div class="project-meta"><div><small>RECIPE / WEBSITE</small><h3 data-i18n="p2">Retseptlar</h3></div><b>↗</b></div>
+        </a>
+        <article class="project-card reveal" data-category="soon">
+          <div class="project-preview preview-store"><span>03</span><div class="store-word">KINGSMAN</div></div>
+          <div class="project-meta"><div><small>E-COMMERCE</small><h3>Kingsman</h3></div><b data-i18n="soon">Soon</b></div>
+        </article>
+        <article class="project-card reveal" data-category="soon">
+          <div class="project-preview preview-market"><span>04</span><div class="market-orb"></div></div>
+          <div class="project-meta"><div><small>MARKETPLACE</small><h3>Marketplace</h3></div><b data-i18n="soon">Soon</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="process section-shell">
+      <div class="section-heading reveal"><p class="section-index">04 / 05</p><h2 data-i18n="how">Ish jarayoni</h2></div>
+      <div class="process-list reveal">
+        <article><span>01</span><h3 data-i18n="h1">Muloqot</h3><p data-i18n="h1d">G‘oya, maqsad va talablarni aniqlaymiz.</p></article>
+        <article><span>02</span><h3 data-i18n="h2">Dizayn</h3><p data-i18n="h2d">Unikal maket va vizual tizim yarataman.</p></article>
+        <article><span>03</span><h3 data-i18n="h3">Development</h3><p data-i18n="h3d">Kod, animatsiya va responsivlikni quraman.</p></article>
+        <article><span>04</span><h3 data-i18n="h4">Launch</h3><p data-i18n="h4d">Tekshiraman, joylayman va havolasini beraman.</p></article>
+      </div>
+    </section>
+
+    <section class="game-section section-shell" id="game">
+      <div class="game-card reveal">
+        <div class="game-copy">
+          <p class="section-index">BONUS</p><h2 data-i18n="game">Yulduzlarni tuting</h2>
+          <p data-i18n="gameHint">20 soniyada imkon qadar ko‘p yulduzni bosishga harakat qiling.</p>
+          <div class="game-stats"><div><small data-i18n="score">Ball</small><strong id="score">0</strong></div><div><small data-i18n="time">Vaqt</small><strong><span id="time">20</span>s</strong></div><div><small data-i18n="best">Rekord</small><strong id="best">0</strong></div></div>
+        </div>
+        <div class="game-area">
+          <button id="startBtn" class="button button-primary" data-i18n="start">O‘ynash</button>
+          <button id="target" aria-label="Yulduzni tutish">✦</button>
+          <div class="game-grid" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-shell" id="faq">
+      <div class="section-heading reveal"><p class="section-index">05 / 05</p><h2 data-i18n="faq">Savollar</h2></div>
+      <div class="faq-list reveal">
+        <details><summary><span data-i18n="q1">Sayt qancha vaqtda tayyor bo‘ladi?</span><i>+</i></summary><p data-i18n="a1">Hajmi va murakkabligiga bog‘liq. Birinchidan sizning ehtiyojingizni aniqlaymiz.</p></details>
+        <details><summary><span data-i18n="q2">Sayt telefonda ham ochiladimi?</span><i>+</i></summary><p data-i18n="a2">Ha. Barcha loyihalar mobil, planshet va kompyuter uchun moslashtiriladi.</p></details>
+        <details><summary><span data-i18n="q3">Qanday buyurtma beraman?</span><i>+</i></summary><p data-i18n="a3">Telegram orqali @Scarp1onuz ga yozing va g‘oyangizni aytib bering.</p></details>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <div class="contact-card reveal">
+        <p class="section-index" data-i18n="contactLabel">Keling, birga ishlaymiz</p>
+        <h2 data-i18n="contactTitle">Biror fikr bormi?</h2>
+        <a href="https://t.me/Scarp1onuz" target="_blank" rel="noopener" class="contact-link"><span>@Scarp1onuz</span><i>↗</i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top"><span class="brand-mark">S</span><span>Scarpion<span class="accent-dot">.</span>uz</span></a>
+    <p>© 2026 <span data-i18n="rights">Barcha huquqlar himoyalangan</span></p>
+    <a href="#top" class="back-top" aria-label="Yuqoriga"><span>↑</span></a>
+  </footer>
+
+  <script src="script.js?v=20261212theme"></script>
+</body>
+</html>
